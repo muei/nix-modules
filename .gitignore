@@ -1,0 +1,24 @@
+# ---- secrets / credentials (nix/ = upstream, zero secrets; the workspace's
+# real credentials live in mysecrets/ at the repo root) ----
+*.key
+*.pem
+*.pgp
+*.gpg
+*.asc
+*.crt
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+.env
+.env.*
+!*.env.example
+
+# ---- editor / system temp files ----
+*.swp
+*~
+.DS_Store
+
+# ---- Nix build outputs ----
+# `nix build`/`nixos-rebuild` result symlink (ephemeral store path)
+result

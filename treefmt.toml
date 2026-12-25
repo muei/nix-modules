@@ -1,0 +1,14 @@
+# treefmt — formatter config (run: nix fmt).
+# Only .nix via nixfmt (RFC style) for now. Shell scripts are checked with
+# shellcheck (see .pi/AGENTS.md) but intentionally NOT auto-formatted here —
+# shfmt would churn nixos-install's 4-space layout; revisit if desired.
+[global]
+excludes = [
+  ".git/**",
+  "flake.lock",
+  "dotfiles/.templates/config.template.json",
+]
+
+[formatter.nixfmt]
+command = "nixfmt"
+includes = ["*.nix"]
